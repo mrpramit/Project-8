@@ -2,10 +2,11 @@
 
 A modern, responsive, and interactive e-learning platform landing page completely built from a Figma design. 
 
-![Screenshot of the website](images/app_mockup.jpg) <!-- Update this path if you add a real screenshot of the site -->
+<img width="1311" height="614" alt="image" src="https://github.com/user-attachments/assets/331310a5-9b8e-4664-9178-a6ee3ad103d4" />
+ 
 
 ## 🚀 Live Demo
-*(Add your hosted live link here, e.g., Vercel or GitHub Pages)*
+(https://project-8-kohl.vercel.app/)
 
 ## ✨ Features
 - **Pixel-Perfect Design:** Faithfully translated from a professional Figma mockup.
